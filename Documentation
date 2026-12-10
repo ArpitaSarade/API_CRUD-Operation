@@ -1,0 +1,48 @@
+API Documentation
+
+This API is used to manage tasks through different HTTP methods.
+
+1. Create Task
+
+- Method: POST
+- URL: "/tasks"
+- Body: title and description
+- Status: 201 Created
+
+2. Get All Tasks
+
+- Method: GET
+- URL: "/tasks"
+- Status: 200 OK
+
+3. Get Task by ID
+
+- Method: GET
+- URL: "/tasks/:id"
+- Status: 200 OK
+- If task is not found: 404
+
+4. Update Task
+
+- Method: PUT
+- URL: "/tasks/:id"
+- Body: updated title and description
+- Status: 200 OK
+
+5. Delete Task
+
+- Method: DELETE
+- URL: "/tasks/:id"
+- Status: 200 OK
+
+Error Handling
+
+- 400 – Invalid input
+- 404 – Task not found
+
+Sample Request Body
+
+{
+  "title": "Learn React",
+  "description": "React Completed"
+}
